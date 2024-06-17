@@ -1,0 +1,12 @@
+Welcome to the SPVM::R wiki!
+
+## Difference between R class in SPVM and R language
+
+The subtraction operation in R language is `sub` method in R class in SPVM.
+
+Character type in R language is string type in R class in SPVM.
+
+`as_character` function in R language is `to_string` in R class in SPVM.
+
+`as_xxx` function in R language is `to_xxx` in R class in SPVM.
+ 
