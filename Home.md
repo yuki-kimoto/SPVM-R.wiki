@@ -9,4 +9,7 @@ Character type in R language is string type in R class in SPVM.
 `as_character` function in R language is `to_string` in R class in SPVM.
 
 `as_xxx` function in R language is `to_xxx` in R class in SPVM.
+
+`logical` type does not exists in R class in SPVM.
+
  
