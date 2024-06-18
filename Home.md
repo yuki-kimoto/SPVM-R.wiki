@@ -17,3 +17,7 @@ Character type in R language is string type in R class in SPVM.
  `is_nan` function in R language is `isnan` in R class in SPVM.
 
 `Conj` function in R language is `conj` in R class in SPVM.
+
+`Re` function in R language is `re` in R class in SPVM.
+
+`Im` function in R language is `im` in R class in SPVM.
