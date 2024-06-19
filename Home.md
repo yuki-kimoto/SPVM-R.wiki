@@ -28,6 +28,10 @@ Character type in R language is string type in R class in SPVM.
 
 If C99 functions exists(`ceil`, `isinf`, `isnan`, etc), their names are used.
 
+Lower case letters and `_` are prefered than upper case letters.
+
+`to` is prefered than `as`.
+
 ## Cook Book
 
 ### How to append elements.
