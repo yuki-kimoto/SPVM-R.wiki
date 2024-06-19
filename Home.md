@@ -38,3 +38,14 @@ my $y = $op->c([3.0]);
 my $z = $op->c(Array->merge_double($x->data, $y->data));
 
 ```
+
+## Features SPVM::R distribution does not contains
+
+Statistics
+
+Charts
+
+These may be released as CPAN modules.
+
+R distribution itself only contains n-dimension array of integer, floating-point and complex number and their operations, and matrix operations.
+
