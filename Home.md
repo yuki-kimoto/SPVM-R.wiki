@@ -21,3 +21,20 @@ Character type in R language is string type in R class in SPVM.
 `Re` function in R language is `re` in R class in SPVM.
 
 `Im` function in R language is `im` in R class in SPVM.
+
+## Cook Book
+
+### How to append elements.
+
+A new n-dimension array must be created because a n-dimension array is fixed-length data structure.
+
+```
+my $op = R::Operation::Double->new;
+
+my $x = $op->c([1.0, 2.0]);
+
+my $y = $op->c([3.0]);
+
+my $z = $op->c(Array->merge_double($x->data, $y->data));
+
+```
