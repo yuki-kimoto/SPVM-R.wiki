@@ -28,6 +28,8 @@ Automatical type conversions are not performed in SPVM::R.
 
 Broadcast are not performed in SPVM::R. Use `rep_length` manually.
 
+Index starts from 0 in SPVM::R.
+
 ## The Reason for Difference between SPVM::R and R language
 
 If C99 functions exists(`ceil`, `isinf`, `isnan`, etc), their names are used.
