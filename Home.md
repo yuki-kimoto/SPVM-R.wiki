@@ -1,32 +1,32 @@
 Welcome to the SPVM::R wiki!
 
-## Difference between R class in SPVM and R language
+## Difference between SPVM::R and R language
 
-The subtraction operation in R language is `sub` method in R class in SPVM.
+The subtraction operation in R language is `sub` method in SPVM::R.
 
-Character type in R language is string type in R class in SPVM.
+Character type in R language is string type in SPVM::R.
 
-`as_character` function in R language is `to_string` in R class in SPVM.
+`as_character` function in R language is `to_string` in SPVM::R.
 
-`as_xxx` function in R language is `to_xxx` in R class in SPVM.
+`as_xxx` function in R language is `to_xxx` in SPVM::R.
 
-`logical` type does not exists in R class in SPVM.
+`logical` type does not exists in SPVM::R.
 
- `is_infinite` function in R language is `isinf` in R class in SPVM.
+ `is_infinite` function in R language is `isinf` in SPVM::R.
 
- `is_nan` function in R language is `isnan` in R class in SPVM.
+ `is_nan` function in R language is `isnan` in SPVM::R.
 
-`Conj` function in R language is `conj` in R class in SPVM.
+`Conj` function in R language is `conj` in SPVM::R.
 
-`Re` function in R language is `re` in R class in SPVM.
+`Re` function in R language is `re` in SPVM::R.
 
-`Im` function in R language is `im` in R class in SPVM.
+`Im` function in R language is `im` in SPVM::R.
 
-`ceiling` function in R language is `ceil` in R class in SPVM.
+`ceiling` function in R language is `ceil` in SPVM::R.
 
-Automatical type conversions are not performed in R class in SPVM.
+Automatical type conversions are not performed in SPVM::R.
 
-## The Reason for Difference between R class in SPVM and R language
+## The Reason for Difference between SPVM::R and R language
 
 If C99 functions exists(`ceil`, `isinf`, `isnan`, etc), their names are used.
 
