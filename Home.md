@@ -24,6 +24,8 @@ Character type in R language is string type in R class in SPVM.
 
 `ceiling` function in R language is `ceil` in R class in SPVM.
 
+Automatical type conversions are not performed in R class in SPVM.
+
 ## The Reason for Difference between R class in SPVM and R language
 
 If C99 functions exists(`ceil`, `isinf`, `isnan`, etc), their names are used.
