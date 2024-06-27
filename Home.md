@@ -64,8 +64,6 @@ Statistics
 
 Charts
 
-Data Frame Operations
-
 These may be released as CPAN modules.
 
 R distribution itself only contains n-dimension array of integer, floating-point and complex number, their operations, data frame class, data frame operations, matrix operations.
