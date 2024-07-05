@@ -8,9 +8,9 @@ Character type in R language is string type in SPVM::R.
 
 `NULL` in R language is `undef` in SPVM::R.
 
-`as_character` function in R language is `to_string` in SPVM::R.
+`as_character` function in R language is `to_string_ndarray` in SPVM::R.
 
-`as_xxx` function in R language is `to_xxx` in SPVM::R.
+`as_xxx` function in R language is `to_xxx_ndarray` in SPVM::R.
 
 `logical` type does not exists in SPVM::R.
 
