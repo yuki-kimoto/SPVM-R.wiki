@@ -51,13 +51,13 @@ Lower case letters and `_` are prefered than upper case letters.
 A new n-dimension array must be created because a n-dimension array is fixed-length data structure.
 
 ```
-my $op = R::Operation::Double->new;
+use R::Operation::Double as DOP;
 
-my $x = $op->c([1.0, 2.0]);
+my $x = DOP->c([(double)1, 2]);
 
-my $y = $op->c([3.0]);
+my $y = DOP->c([(double)3]);
 
-my $z = $op->c(Array->merge_double($x->data, $y->data));
+my $z = DOP->c(Array->merge_double($x->data, $y->data));
 ```
 
 ## Features SPVM::R distribution does not contains
