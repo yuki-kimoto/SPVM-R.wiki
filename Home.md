@@ -1,5 +1,9 @@
 Welcome to the SPVM::R wiki!
 
+## Tutorial
+
+[[SPVM::R Tutorial|Tutorial]]
+
 ## Difference between SPVM::R and R language
 
 The subtraction operation in R language is `sub` method in SPVM::R.
