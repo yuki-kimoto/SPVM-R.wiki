@@ -2,7 +2,7 @@ Welcome to the SPVM::R wiki!
 
 ## Tutorial
 
-[[SPVM::R Tutorial|Tutorial]]
+[[SPVM::R Tutorial|SPVM::R Tutorial]]
 
 ## Difference between SPVM::R and R language
 
