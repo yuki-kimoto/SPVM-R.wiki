@@ -18,10 +18,6 @@ Character type in R language is string type in SPVM::R.
 
 `logical` type does not exists in SPVM::R.
 
- `is_infinite` function in R language is `isinf` in SPVM::R.
-
- `is_nan` function in R language is `isnan` in SPVM::R.
-
 `Conj` function in R language is `conj` in SPVM::R.
 
 `Re` function in R language is `re` in SPVM::R.
