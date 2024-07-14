@@ -12,11 +12,9 @@ Character type in R language is string type in SPVM::R.
 
 `NULL` in R language is `undef` in SPVM::R.
 
-`as_character` function in R language is `to_string_ndarray` in SPVM::R.
+`as.character` function in R language is `to_string_ndarray` in SPVM::R.
 
-`as_xxx` function in R language is `to_xxx_ndarray` in SPVM::R.
-
-`logical` type does not exists in SPVM::R.
+`as.xxx` function in R language is `to_xxx_ndarray` in SPVM::R.
 
 `Conj` function in R language is `conj` in SPVM::R.
 
@@ -24,7 +22,7 @@ Character type in R language is string type in SPVM::R.
 
 `Im` function in R language is `im` in SPVM::R.
 
-`ceiling` function in R language is `ceil` in SPVM::R.
+`logical` type does not exists in SPVM::R.
 
 Automatical type conversions are not performed in SPVM::R.
 
@@ -34,15 +32,15 @@ Index starts from 0 in SPVM::R.
 
 Minus index is not supported in SPVM::R.
 
-Getting operation does not drop its dimension.
+Slice operation does not drop its dimension.
 
 ## The Reason for Difference between SPVM::R and R language
-
-If C99 functions exists(`ceil`, `isinf`, `isnan`, etc), their names are used.
 
 Lower case letters and `_` are prefered than upper case letters.
 
 `to` is prefered than `as`.
+
+`_` is prefered than `.`(is_xxx is prefered than is.xxx).
 
 ## Cook Book
 
