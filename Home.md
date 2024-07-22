@@ -63,9 +63,10 @@ my $z = DOP->c(Array->merge_double($x->data, $y->data));
 Features SPVM::R distribution does not contains are
 
 - File IO
-- Statistics
+- Statistics features except for sum, max, min, mean.
 - Charts
 - apply functions
+- Vector/Matrix features in R::OP::Int/R::OP::Long class.
 
 These may be released as CPAN modules.
 
