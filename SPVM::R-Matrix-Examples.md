@@ -84,3 +84,34 @@ The following is the same as avobe, but simple.
 ```
 my $mat = MDOP->diag(DOP->rep(2, 3));
 ```
+
+## Matrix Addition
+
+Matrix addition.
+
+```
+use R::OP::Double as DOP;
+use R::OP::Matrix::Double as MDOP;
+
+my $mat1 = MDOP->matrix(DOP->seq(1, 9), 3, 3);
+
+my $mat2 = MDOP->matrix(DOP->seq(-1, -9), 3, 3);
+
+my $mat3 = DOP->add($mat1, $mat2);
+```
+
+## Matrix Subtraction
+
+Matrix addition.
+
+```
+use R::OP::Double as DOP;
+use R::OP::Matrix::Double as MDOP;
+
+my $mat1 = MDOP->matrix(DOP->seq(1, 9), 3, 3);
+
+my $mat2 = MDOP->matrix(DOP->seq(-1, -9), 3, 3);
+
+my $mat3 = DOP->sub($mat1, $mat2);
+```
+
