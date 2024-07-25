@@ -174,6 +174,32 @@ my $mat_ret = MDOP->mul($mat1, $mat2);
 
 Note `MDOP->mul`, not `DOP->mul`.
 
+## Matrix Scalar Multiplication
+
+```
+use R::OP::Double as DOP;
+use R::OP::Matrix::Double as MDOP;
+
+my $mat1 = MDOP->matrix(DOP->seq(1, 9), 3, 3);
+
+my $scalar = DOP->c((double)2);
+
+my $mat_ret = DOP->scamul($mat1, $scalar);
+```
+
+## Matrix Scalar Division
+
+```
+use R::OP::Double as DOP;
+use R::OP::Matrix::Double as MDOP;
+
+my $mat1 = MDOP->matrix(DOP->seq(1, 9), 3, 3);
+
+my $scalar = DOP->c((double)2);
+
+my $mat_ret = DOP->scadiv($mat1, $scalar);
+```
+
 ## Transpose Matrix
 
 Transpose a matrix.
