@@ -144,7 +144,7 @@ my $mat_ret = DOP->add($mat1, $mat2);
 
 ## Matrix Subtraction
 
-Matrix addition.
+Matrix subtraction.
 
 ```
 use R::OP::Double as DOP;
