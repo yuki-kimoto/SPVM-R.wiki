@@ -368,12 +368,12 @@ my $mat_ret = DCOP->conj(MDCOP->t($mat1));
 
 ### How to bind matrix.
 
-Use `cbind` method or `rbind` method.
+Use `R::OP::Matrix#cbind` method or `R::OP::Matrix#rbind` method.
 
 ### How to check if a n-dimension array is treated as a matrix or a vector.
 
-Use `is_vector` method for a vector.
+Use `R::NDArray#is_vector` method for a vector.
 
-Use `is_matrix` method for a matrix.
+Use `R::NDArray#is_matrix` method for a matrix.
 
-Use `is_squre_matrix` method for a squre matrix.
+Use `R::NDArray#is_squre_matrix` method for a squre matrix.
