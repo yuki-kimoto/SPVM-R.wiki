@@ -363,3 +363,11 @@ my $mat1 = MDCOP->matrix_byrow($data, 3, 3);
 
 my $mat_ret = DCOP->conj(MDCOP->t($mat1));
 ```
+
+## FAQ
+
+### How to bind matrix.
+
+Use `cbind` or `rbind`.
+
+
