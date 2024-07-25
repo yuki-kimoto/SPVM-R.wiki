@@ -186,3 +186,16 @@ my $mat1 = MDOP->matrix(DOP->seq(1, 9), 3, 3);
 
 my $mat_ret = MDOP->t($mat1);
 ```
+
+## Get Trace of Matrix
+
+et Trace of Matrix.
+
+```
+use R::OP::Double as DOP;
+use R::OP::Matrix::Double as MDOP;
+
+my $mat1 = MDOP->matrix(DOP->seq(1, 9), 3, 3);
+
+my $ret = DOP->sum(MDOP->slice_diag($mat1));
+```
