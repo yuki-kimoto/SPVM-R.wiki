@@ -4,6 +4,10 @@ Welcome to the SPVM::R wiki!
 
 [[SPVM::R Tutorial|SPVM::R Tutorial]]
 
+## Examples
+
+[[SPVM::R Matrix Examples]]
+
 ## Difference between SPVM::R and R language
 
 The subtraction operation in R language is `sub` method in SPVM::R.
