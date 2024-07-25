@@ -40,9 +40,9 @@ If you want to write initial data by row major order, use `matrix_byrow`.
 ```
 my $data = [
   (double)
-  1, 4, 7
-  2, 5, 8
-  3, 6, 9
+  1, 2, 3
+  4, 5, 6
+  7, 8, 9
 ];
 my $mat = MDOP->matrix_byrow($data, 3, 3);
 ```
@@ -55,9 +55,9 @@ warn $mat->to_string;
 
 ```
      [,0] [,1] [,2]
-[0]    1    4    7
-[1]    2    5    8
-[2]    3    6    9
+[0]    1    2    3
+[1]    4    5    6
+[2]    7    8    9
 ```
 
 ## Identity Matrix
@@ -135,9 +135,9 @@ Matrix addition.
 use R::OP::Double as DOP;
 use R::OP::Matrix::Double as MDOP;
 
-my $mat1 = MDOP->matrix(DOP->seq(1, 9), 3, 3);
+my $mat1 = MDOP->matrix_byrow(DOP->seq(1, 9), 3, 3);
 
-my $mat2 = MDOP->matrix(DOP->seq(-1, -9), 3, 3);
+my $mat2 = MDOP->matrix_byrow(DOP->seq(-1, -9), 3, 3);
 
 my $mat_ret = DOP->add($mat1, $mat2);
 ```
@@ -150,9 +150,9 @@ Matrix subtraction.
 use R::OP::Double as DOP;
 use R::OP::Matrix::Double as MDOP;
 
-my $mat1 = MDOP->matrix(DOP->seq(1, 9), 3, 3);
+my $mat1 = MDOP->matrix_byrow(DOP->seq(1, 9), 3, 3);
 
-my $mat2 = MDOP->matrix(DOP->seq(-1, -9), 3, 3);
+my $mat2 = MDOP->matrix_byrow(DOP->seq(-1, -9), 3, 3);
 
 my $mat_ret = DOP->sub($mat1, $mat2);
 ```
@@ -165,14 +165,27 @@ Matrix multiplication.
 use R::OP::Double as DOP;
 use R::OP::Matrix::Double as MDOP;
 
-my $mat1 = MDOP->matrix(DOP->seq(1, 9), 3, 3);
+my $mat1 = MDOP->matrix_byrow(DOP->seq(1, 9), 3, 3);
 
-my $mat2 = MDOP->matrix(DOP->seq(-1, -9), 3, 3);
+my $mat2 = MDOP->matrix_byrow(DOP->seq(-1, -9), 3, 3);
 
 my $mat_ret = MDOP->mul($mat1, $mat2);
 ```
 
 Note `MDOP->mul`, not `DOP->mul`.
+
+A matrix * a vector.
+
+```
+use R::OP::Double as DOP;
+use R::OP::Matrix::Double as MDOP;
+
+my $mat1 = MDOP->matrix_byrow(DOP->seq(1, 9), 3, 3);
+
+my $vec = DOP->seq(1, 3);
+
+my $mat_ret = MDOP->mul($mat1, $vec);
+```
 
 ## Matrix Scalar Multiplication
 
@@ -180,7 +193,7 @@ Note `MDOP->mul`, not `DOP->mul`.
 use R::OP::Double as DOP;
 use R::OP::Matrix::Double as MDOP;
 
-my $mat1 = MDOP->matrix(DOP->seq(1, 9), 3, 3);
+my $mat1 = MDOP->matrix_byrow(DOP->seq(1, 9), 3, 3);
 
 my $scalar = DOP->c((double)2);
 
@@ -193,7 +206,7 @@ my $mat_ret = DOP->scamul($mat1, $scalar);
 use R::OP::Double as DOP;
 use R::OP::Matrix::Double as MDOP;
 
-my $mat1 = MDOP->matrix(DOP->seq(1, 9), 3, 3);
+my $mat1 = MDOP->matrix_byrow(DOP->seq(1, 9), 3, 3);
 
 my $scalar = DOP->c((double)2);
 
@@ -208,20 +221,20 @@ Transpose a matrix.
 use R::OP::Double as DOP;
 use R::OP::Matrix::Double as MDOP;
 
-my $mat1 = MDOP->matrix(DOP->seq(1, 9), 3, 3);
+my $mat1 = MDOP->matrix_byrow(DOP->seq(1, 9), 3, 3);
 
 my $mat_ret = MDOP->t($mat1);
 ```
 
 ## Get Trace of Matrix
 
-et Trace of Matrix.
+Get the trace of a matrix.
 
 ```
 use R::OP::Double as DOP;
 use R::OP::Matrix::Double as MDOP;
 
-my $mat1 = MDOP->matrix(DOP->seq(1, 9), 3, 3);
+my $mat1 = MDOP->matrix_byrow(DOP->seq(1, 9), 3, 3);
 
 my $ret = DOP->sum(MDOP->slice_diag($mat1));
 ```
