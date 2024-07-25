@@ -279,3 +279,21 @@ my $mat1 = MDCOP->matrix_byrow($data, 3, 3);
 my $mat_ret = DCOP->conj($mat1);
 ```
 
+### Adjugate Matrix
+
+Get adjugate matrix.
+
+```
+use R::OP::DoubleComplex as DCOP;
+use R::OP::Matrix::DoubleComplex as MDCOP;
+
+# 1-i, 2-2i, 3-3i, ...
+my $data = [
+  1,-1,  2,-2,  3,-3,
+  4,-4,  5,-5,  6,-6,
+  7,-7,  8,-8,  9,-9
+];
+my $mat1 = MDCOP->matrix_byrow($data, 3, 3);
+
+my $mat_ret = DCOP->conj(MDCOP->t($mat1));
+```
