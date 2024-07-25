@@ -368,6 +368,10 @@ my $mat_ret = DCOP->conj(MDCOP->t($mat1));
 
 ### How to bind matrix.
 
-Use `cbind` or `rbind`.
+Use `cbind` method or `rbind` method.
 
+### How to check if a n-dimension array is a matrix.
 
+Use `is_matrix` method.
+
+Use `is_squre_matrix` method for a squre matrix.
