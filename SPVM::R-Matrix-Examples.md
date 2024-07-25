@@ -370,8 +370,10 @@ my $mat_ret = DCOP->conj(MDCOP->t($mat1));
 
 Use `cbind` method or `rbind` method.
 
-### How to check if a n-dimension array is a matrix.
+### How to check if a n-dimension array is treated as a matrix or a vector.
 
-Use `is_matrix` method.
+Use `is_vector` method for a vector.
+
+Use `is_matrix` method for a matrix.
 
 Use `is_squre_matrix` method for a squre matrix.
