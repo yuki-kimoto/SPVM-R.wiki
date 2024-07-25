@@ -238,3 +238,44 @@ my $mat1 = MDOP->matrix_byrow(DOP->seq(1, 9), 3, 3);
 
 my $ret = DOP->sum(MDOP->slice_diag($mat1));
 ```
+
+## Complex Matrix
+
+Complex Matrix.
+
+```
+use R::OP::DoubleComplex as DCOP;
+use R::OP::Matrix::DoubleComplex as MDCOP;
+
+# 1-i, 2-2i, 3-3i, ...
+my $data = [
+  1,-1,  2,-2,  3,-3,
+  4,-4,  5,-5,  6,-6,
+  7,-7,  8,-8,  9,-9
+];
+my $mat1 = MDCOP->matrix_byrow($data, 3, 3);
+
+my $mat2 = MDCOP->matrix_byrow($data, 3, 3);
+
+my $add = DCOP->add($mat1, $mat2);
+```
+
+### Complex Conjugate
+
+Get complex conjugate.
+
+```
+use R::OP::DoubleComplex as DCOP;
+use R::OP::Matrix::DoubleComplex as MDCOP;
+
+# 1-i, 2-2i, 3-3i, ...
+my $data = [
+  1,-1,  2,-2,  3,-3,
+  4,-4,  5,-5,  6,-6,
+  7,-7,  8,-8,  9,-9
+];
+my $mat1 = MDCOP->matrix_byrow($data, 3, 3);
+
+my $mat_ret = DCOP->conj($mat1);
+```
+
