@@ -60,6 +60,28 @@ warn $mat->to_string;
 [2]    7    8    9
 ```
 
+## Slice Matrix
+
+Get row and column by slicing matrix.
+
+```
+use R::OP::Int as IOP;
+
+my $data = [
+  (double)
+  1, 2, 3
+  4, 5, 6
+  7, 8, 9
+];
+my $mat = MDOP->matrix_byrow($data, 3, 3);
+
+# 1, 4, 7
+my $col_vec = $mat->slice([IOP->undef, IOP->c([0])])->drop_dim;
+
+# 1, 2, 3
+my $row_vec = $mat->slice([IOP->c([0]), IOP->undef])->drop_dim;
+```
+
 ## Identity Matrix
 
 Identity matrix.
