@@ -239,6 +239,17 @@ my $mat1 = MDOP->matrix_byrow(DOP->seq(1, 9), 3, 3);
 my $ret = DOP->sum(MDOP->slice_diag($mat1));
 ```
 
+## Determinant
+
+```
+use R::OP::Double as DOP;
+use R::OP::Matrix::Double as MDOP;
+
+my $mat1 = MDOP->matrix_byrow(DOP->seq(1, 9), 3, 3);
+
+my $ret = MDOP->det($mat1);
+```
+
 ## Complex Matrix
 
 Complex Matrix.
