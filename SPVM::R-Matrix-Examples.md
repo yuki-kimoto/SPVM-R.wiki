@@ -60,6 +60,26 @@ warn $mat->to_string;
 [2]    7    8    9
 ```
 
+Using `seq` method.
+
+```
+my $mat = MDOP->matrix_byrow(DOP->c(1, 9), 3, 3);
+```
+
+## Get Row Number and Column Number
+
+Get row number and column number.
+
+```
+my $mat = MDOP->matrix_byrow(DOP->c(1, 9), 3, 3);
+
+# Row number
+my $nrow = $mat->nrow;
+
+# Column number
+my $ncol = $mat->ncol;
+```
+
 ## Slice Matrix
 
 Get row and column by slicing matrix.
