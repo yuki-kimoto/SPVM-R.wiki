@@ -139,7 +139,7 @@ my $mat1 = MDOP->matrix(DOP->seq(1, 9), 3, 3);
 
 my $mat2 = MDOP->matrix(DOP->seq(-1, -9), 3, 3);
 
-my $mat3 = DOP->add($mat1, $mat2);
+my $mat_ret = DOP->add($mat1, $mat2);
 ```
 
 ## Matrix Subtraction
@@ -154,7 +154,7 @@ my $mat1 = MDOP->matrix(DOP->seq(1, 9), 3, 3);
 
 my $mat2 = MDOP->matrix(DOP->seq(-1, -9), 3, 3);
 
-my $mat3 = DOP->sub($mat1, $mat2);
+my $mat_ret = DOP->sub($mat1, $mat2);
 ```
 
 ## Matrix Multiplication
@@ -169,7 +169,7 @@ my $mat1 = MDOP->matrix(DOP->seq(1, 9), 3, 3);
 
 my $mat2 = MDOP->matrix(DOP->seq(-1, -9), 3, 3);
 
-my $mat3 = MDOP->mul($mat1, $mat2);
+my $mat_ret = MDOP->mul($mat1, $mat2);
 ```
 
 Note `MDOP->mul`, not `DOP->mul`.
