@@ -1,26 +1,68 @@
 SPVM::R Matrix Examples.
 
+## Creating Matrix
+
+Create a matrix.
+
+```
+use R::OP::Double as DOP;
+use R::OP::Matrix::Double as MDOP;
+
+# 3 * 3 Matrix
+my $data = [(double)1, 2, 3, 4, 5, 6, 7, 8, 9];
+my $mat = MDOP->matrix($data, 3, 3);
+```
+
+The following is the same as above, but simple.
+
+```
+# 3 * 3 Matrix
+my $mat = MDOP->matrix(DOP->seq(1, 9), 3, 3);
+```
+
+Output:
+
+```
+warn $mat->to_string;
+```
+
+```
+     [,0] [,1] [,2]
+[0]    1    4    7
+[1]    2    5    8
+[2]    3    6    9
+```
+
+The data order is column major.
+
+If you want to write initial data by row major order, use `matrix_byrow`.
+
+```
+my $data = [
+  (double)
+  1, 4, 7
+  2, 5, 8
+  3, 6, 9
+];
+my $mat = MDOP->matrix_byrow($data, 3, 3);
+```
+
+Output:
+
+```
+warn $mat->to_string;
+```
+
+```
+     [,0] [,1] [,2]
+[0]    1    4    7
+[1]    2    5    8
+[2]    3    6    9
+```
+
 ## Identity Matrix
 
 Identity matrix.
-
-```
-use R::OP::Matrix::Double as MDOP;
-
-my $data = [
-  (double)
-  1, 0
-  0, 1
-];
-my $mat = MDOP->matrix_byrow($data, 2, 2);
-```
-
-The following is the same as avobe, but simple.
-
-```
-my $n = 2;
-my $mat = MDOP->identity($n);
-```
 
 ```
 my $data = [
