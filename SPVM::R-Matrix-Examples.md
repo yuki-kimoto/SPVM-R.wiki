@@ -157,3 +157,19 @@ my $mat2 = MDOP->matrix(DOP->seq(-1, -9), 3, 3);
 my $mat3 = DOP->sub($mat1, $mat2);
 ```
 
+## Matrix Multiplication
+
+Matrix multiplication.
+
+```
+use R::OP::Double as DOP;
+use R::OP::Matrix::Double as MDOP;
+
+my $mat1 = MDOP->matrix(DOP->seq(1, 9), 3, 3);
+
+my $mat2 = MDOP->matrix(DOP->seq(-1, -9), 3, 3);
+
+my $mat3 = MDOP->mul($mat1, $mat2);
+```
+
+Note `MDOP->mul`, not `DOP->mul`.
