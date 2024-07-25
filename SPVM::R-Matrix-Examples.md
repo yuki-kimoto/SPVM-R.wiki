@@ -1,6 +1,6 @@
 SPVM::R Matrix Examples.
 
-## Creating Matrix
+## Create Matrix
 
 Create a matrix.
 
@@ -173,3 +173,16 @@ my $mat_ret = MDOP->mul($mat1, $mat2);
 ```
 
 Note `MDOP->mul`, not `DOP->mul`.
+
+## Transpose Matrix
+
+Transpose a matrix.
+
+```
+use R::OP::Double as DOP;
+use R::OP::Matrix::Double as MDOP;
+
+my $mat1 = MDOP->matrix(DOP->seq(1, 9), 3, 3);
+
+my $mat_ret = MDOP->t($mat1);
+```
