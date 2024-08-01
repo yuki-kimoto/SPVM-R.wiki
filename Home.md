@@ -75,3 +75,10 @@ Features SPVM::R distribution does not contains are
 These may be released as CPAN modules.
 
 R distribution itself only contains n-dimension array of integer, floating-point and complex number, their operations, data frame class, data frame operations, matrix operations.
+
+## FAQ
+
+### How to bind Eigen C++ library to my SPVM::R::Foo module?
+
+See the implementations of <a href="https://github.com/yuki-kimoto/SPVM-R/tree/master/lib/SPVM/R/OP/Matrix">SPVM::R::Matrix::Foo</a>.
+
