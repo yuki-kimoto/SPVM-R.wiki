@@ -22,7 +22,14 @@ $data_frame->set_col("Name" => STROP->c(["Mike, "Ken", "Yumi"]));
 $data_frame->set_col("Age" => IOP->c([12, 20, 15]));
 $data_frame->set_col("Height" => DOP->c([(double)160.7, 173.2, 153.3]));
 $data_frame->set_col("Birth" => TPOP->c(["2010-10-15", "2000-07-08", "2020-02-08"]));
+```
 
+### Get a Column
+
+Get a column.
+
+```
+my $name_ndarray = $data_frame->col("Name");
 ```
 
 ### How to Represent NA Values
