@@ -86,3 +86,9 @@ $data_frame->sort(["Age", "Height"]);
 # Age asc, Height desc
 $data_frame->sort(["Age", "Height desc"]);
 ```
+
+## FAQ
+
+### How to Bind Data Frame
+
+Use `R::OP::DataFrame#cbind` method or `R::OP::DataFrame#rbind` method.
