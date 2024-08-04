@@ -45,3 +45,21 @@ Examples:
 $data_frame->set_col("Name" => STROP->c(["Mike, "Ken", undef]));
 $data_frame->set_col("Age" => DOP->c([(double)12, Math->NAN, 15]));
 ```
+
+### Sort Rows
+
+Sort rows.
+
+```
+# Age asc
+$data_frame->sort(["Age"]);
+
+# Age desc
+$data_frame->sort(["Age desc"]);
+
+# Age asc, Height asc
+$data_frame->sort(["Age", "Height"]);
+
+# Age asc, Height desc
+$data_frame->sort(["Age", "Height desc"]);
+```
