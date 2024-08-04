@@ -25,3 +25,16 @@ $data_frame->set_col("Birth" => TPOP->c(["2010-10-15", "2000-07-08", "2020-02-08
 
 ```
 
+### How to Represent NA Values
+
+If you use a value as NA, use the following representation corresponding to a type.
+
+|Types|NA Representations|
+|----|----|
+|R::NDArray::Float|nan|
+|R::NDArray::Double|nan|
+|R::NDArray::String|undef|
+|R::NDArray::StringBuffer|undef|
+|R::NDArray::Time::Piece|undef|
+
+Integer types such as R::NDArray::Int class, R::NDArray::Long class cannot represent NA data. Use R::NDArray::Double instead of these integer types.
