@@ -38,3 +38,10 @@ If you use a value as NA, use the following representation corresponding to a ty
 |R::NDArray::Time::Piece|undef|
 
 Integer types such as R::NDArray::Int class, R::NDArray::Long class cannot represent NA data. Use R::NDArray::Double instead of these integer types.
+
+Examples:
+
+```
+$data_frame->set_col("Name" => STROP->c(["Mike, "Ken", undef]));
+$data_frame->set_col("Age" => DOP->c([(double)12, Math->NAN, 15]));
+```
