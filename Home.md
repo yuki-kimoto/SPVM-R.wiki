@@ -4,9 +4,13 @@ Welcome to the SPVM::R wiki!
 
 [[SPVM::R Tutorial|SPVM::R Tutorial]]
 
+[[SPVM::R Data Frame Examples]]
+
 ## Examples
 
 [[SPVM::R Matrix Examples]]
+
+[[SPVM::R Data Frame Examples]]
 
 ## Difference between SPVM::R and R language
 
