@@ -31,8 +31,8 @@ If you use a value as NA, use the following representation corresponding to a ty
 
 |Types|NA Representations|
 |----|----|
-|R::NDArray::Float|Math->NAN|
-|R::NDArray::Double|Math->NAN|
+|R::NDArray::Float|nan(Math->NAN)|
+|R::NDArray::Double|nan(Math->NAN)|
 |R::NDArray::String|undef|
 |R::NDArray::StringBuffer|undef|
 |R::NDArray::Time::Piece|undef|
