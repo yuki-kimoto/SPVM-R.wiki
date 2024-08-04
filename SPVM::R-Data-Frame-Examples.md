@@ -24,6 +24,22 @@ $data_frame->set_col("Height" => DOP->c([(double)160.7, 173.2, 153.3]));
 $data_frame->set_col("Birth" => TPOP->c(["2010-10-15", "2000-07-08", "2020-02-08"]));
 ```
 
+### Get Row Numbers
+
+Get row numbers.
+
+```
+my $nrow = $data_frame->nrow;
+```
+
+### Get Column Numbers
+
+Get column numbers.
+
+```
+my $ncol = $data_frame->ncol;
+```
+
 ### Get a Column
 
 Get a column.
