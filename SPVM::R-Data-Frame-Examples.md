@@ -69,6 +69,20 @@ $data_frame->set_col("Name" => STROP->c(["Mike, "Ken", undef]));
 $data_frame->set_col("Age" => DOP->c([(double)12, Math->NAN, 15]));
 ```
 
+# Get Columns and Rows
+
+Get Columns and Rows.
+
+```
+$data_frame->slice(["Name", "Age"], [IOP->c([0, 1, 2])]); 
+```
+
+You can get rows using conditions.
+
+```
+$data_frame->slice(["Name", "Age"], [IOP->more_than($data_frame->col("Age"))->to_indexes]); 
+```
+
 ### Sort Rows
 
 Sort rows.
@@ -89,6 +103,16 @@ $data_frame->sort(["Age", "Height desc"]);
 
 ## FAQ
 
-### How to Bind Data Frame
+### How to Bind Data Frame?
 
 Use `R::OP::DataFrame#cbind` method or `R::OP::DataFrame#rbind` method.
+
+### Can I use matrix as a column?
+
+Yes.
+
+```
+$data_frame->set_col("Value" => DOP->matrix([(double)1, 2, 3, 4], 2, 2));
+```
+
+You can use any ndarray if dimensions are same in all columns.
