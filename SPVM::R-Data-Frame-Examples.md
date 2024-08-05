@@ -12,6 +12,8 @@ my $data_frame = R::DataFrame->new;
 
 ### Add Columns
 
+Add columns.
+
 ```
 use R::OP::String as STROP;
 use R::OP::Int as IOP;
@@ -69,18 +71,27 @@ $data_frame->set_col("Name" => STROP->c(["Mike, "Ken", undef]));
 $data_frame->set_col("Age" => DOP->c([(double)12, Math->NAN, 15]));
 ```
 
-# Get Columns and Rows
+### Get Columns and Rows
 
-Get Columns and Rows.
+Get columns and rows.
 
 ```
 $data_frame->slice(["Name", "Age"], [IOP->c([0, 1, 2])]); 
 ```
 
-You can get rows using conditions.
+Get rows using conditions.
 
 ```
-$data_frame->slice(["Name", "Age"], [IOP->more_than($data_frame->col("Age"))->to_indexes]); 
+# Age > 12
+my $conditions = IOP->gt($data_frame->col("Age"), IOP->rep(IOP->c(12), $data_frame->nrow);
+$data_frame->slice(["Name", "Age"], [$conditions->to_indexes]);
+
+# Age > 12 && Height < 150.3
+my $conditions = IOP->and(
+  IOP->gt($data_frame->col("Age"), IOP->rep(IOP->c(12), $data_frame->nrow)),
+  IOP->lt($data_frame->col("Height"), IOP->rep(IOP->c(150.3), $data_frame->nrow)),
+);
+$data_frame->slice(["Name", "Age"], [$conditions->to_indexes]);
 ```
 
 ### Sort Rows
@@ -101,13 +112,13 @@ $data_frame->sort(["Age", "Height"]);
 $data_frame->sort(["Age", "Height desc"]);
 ```
 
-## FAQ
+### FAQ
 
-### How to Bind Data Frame?
+#### How to Bind Data Frame?
 
 Use `R::OP::DataFrame#cbind` method or `R::OP::DataFrame#rbind` method.
 
-### Can I use matrix as a column?
+#### Can I use matrix as a column?
 
 Yes.
 
