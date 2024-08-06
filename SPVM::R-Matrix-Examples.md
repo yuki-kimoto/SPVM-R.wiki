@@ -305,6 +305,21 @@ my $mat1 = MDOP->matrix_byrow(DOP->seq(1, 9), 3, 3);
 my $mat_ret = MDOP->solve($mat1);
 ```
 
+## Find Eigen Values and Eigen Vectors
+
+```
+use R::OP::Double as DOP;
+use R::OP::Matrix::Double as MDOP;
+
+my $mat1 = MDOP->matrix_byrow(DOP->seq(1, 9), 3, 3);
+
+my $mat_ret_h = MDOP->eigen($mat1);
+
+my $eigen_vectors = $mat_ret_h->get("vectors")->get_double_complex;
+
+my $eigen_values = $mat_ret_h->get("values")->get_double_complex;
+```
+
 ## Complex Matrix
 
 Complex Matrix.
