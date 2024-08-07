@@ -101,9 +101,11 @@ my $conditions = IOP->and(
 my $ret_data_frame = $data_frame->slice(["Name", "Age"], [$conditions->to_indexes]);
 ```
 
+Only remove rows that contains NA data.
 
-
-
+```
+my $ret_data_frame = DFOP->na_omit($data_frame); 
+```
 
 ### Sort Rows
 
