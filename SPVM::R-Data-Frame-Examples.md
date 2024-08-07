@@ -15,6 +15,7 @@ my $data_frame = R::DataFrame->new;
 Add columns.
 
 ```
+use R::OP::DataFrame as DFOP;
 use R::OP::String as STROP;
 use R::OP::Int as IOP;
 use R::OP::Double as DOP;
@@ -76,7 +77,13 @@ $data_frame->set_col("Age" => DOP->c([(double)12, Math->NAN, 15]));
 Get columns and rows.
 
 ```
-$data_frame->slice(["Name", "Age"], [IOP->c([0, 1, 2])]); 
+my $ret_data_frame = $data_frame->slice(["Name", "Age"], [IOP->c([0, 1, 2])]); 
+```
+
+You can use `subset` method instead.
+
+```
+my $ret_data_frame = DFOP->subset($data_frame, IOP->c([0, 1, 2]), {select => ["Name", "Age"]}); 
 ```
 
 Get rows using conditions.
@@ -91,8 +98,12 @@ my $conditions = IOP->and(
   IOP->gt($data_frame->col("Age"), IOP->rep(IOP->c(12), $data_frame->nrow)),
   IOP->lt($data_frame->col("Height"), IOP->rep(IOP->c(150.3), $data_frame->nrow)),
 );
-$data_frame->slice(["Name", "Age"], [$conditions->to_indexes]);
+my $ret_data_frame = $data_frame->slice(["Name", "Age"], [$conditions->to_indexes]);
 ```
+
+
+
+
 
 ### Sort Rows
 
