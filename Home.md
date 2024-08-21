@@ -6,6 +6,8 @@ Welcome to the SPVM::R wiki!
 
 ## Examples
 
+[[SPVM::R Math Examples]]
+
 [[SPVM::R Matrix Examples]]
 
 [[SPVM::R Data Frame Examples]]
